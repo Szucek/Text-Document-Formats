@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<email date="2024-10-01" id="msg001">
+    <from>noreply@company.com</from>
+    <to>user@example.com</to>
+    <subject>Witamy w serwisie</subject>
+    <body>
+        Witaj,
+        Dziękujemy za rejestrację. Poniżej znajdziesz informacje potrzebne do rozpoczęcia.
+        Pozdrawiamy,
+        Zespół Support
+    </body>
+</email>

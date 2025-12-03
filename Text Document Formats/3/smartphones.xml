@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+    <smartfony>
+        <smartfon marka="Samsung" model="Galaktyka S23" rok_wydania="2023">
+            <specyfikacje>
+                <rozmiar_ekranu jednostka="cal">6.2</rozmiar_ekranu>
+                <pojemnosc_baterii jednostka="mAh">3700</pojemnosc_baterii>
+                <przechowywanie jednostka="GB">256</przechowywanie>
+                <kamera jednostka="MP">50</kamera>
+            </specyfikacje>
+            <cena waluta="USD">799</cena>
+        </smartfon>
+
+        <smartfon marka="Apple" model="iPhone 13" rok_wydania="2021">
+            <specyfikacje>
+                <rozmiar_ekranu jednostka="cal">6.1</rozmiar_ekranu>
+                <pojemnosc_baterii jednostka="mAh">3240</pojemnosc_baterii>
+                <przechowywanie jednostka="GB">128</przechowywanie>
+                <kamera jednostka="MP">12</kamera>
+            </specyfikacje>
+            <cena waluta="USD">799</cena>
+        </smartfon>
+    </smartfony>
+
+    <studenci>
+        <student id="245336" semester="1">Bartosz Szucki</student>
+    </studenci>
+</data>

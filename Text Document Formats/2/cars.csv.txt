@@ -1,0 +1,7 @@
+Zrobic,Model,Rok,Cena (USD)
+Toyota,Korola,2021,20000
+Honda,Obywatelski,2020,22500
+Ford,Skupienie,2019,18000
+Tesla,Model 3,2022,35000
+Volkswagen,Golf,2021,25000
+Toyota,Supra,2000,30000
